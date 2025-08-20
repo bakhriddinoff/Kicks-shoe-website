@@ -232,3 +232,89 @@ h1 {
 .categories {
     background-color: black;
 }
+
+.heading3 {
+    font-size: 74px;
+    color: white;
+    font-weight: 500;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    margin-left: 140px;
+}
+
+.type {
+    display: flex;
+    margin-left: 140px;
+}
+
+.left-shoe {
+    width: 690px;
+    height: 600px;
+    background-color: rgb(236, 238, 240);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-top-left-radius: 50px;
+    position: relative;
+}
+
+.right-shoe {
+    width: 690px;
+    height: 600px;
+    background-color: #F6F6F6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.img-type1 {
+    object-fit: cover;
+    width: 480px;
+    height: 600px;
+}
+
+.img-type2 {
+    border-top-left-radius: 50px;
+}
+
+.top-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.changer-wrapper {
+    display: flex;
+    gap: 10px;
+    margin-right: 50px;
+}
+
+.changer {
+    width: 40px;
+    height: 40px;
+    background-color: white;
+    border-radius: 5px;
+}
+
+.wrapper2 {
+    position: absolute;
+    display: flex;
+    gap: 350px;
+    align-items: end;
+    top:500px;
+}
+
+.heading4 {
+    font-size: 36px;
+}
+
+.btn3 {
+    width: 38px;
+    height: 38px;
+    background-color: black;
+    border-radius: 5px;
+    border: transparent;
+}
