@@ -1,0 +1,12 @@
+*,html {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #E7E7E3;
+    padding-top: 37px;
+    font-family: "Rubik", sans-serif;
+}
+

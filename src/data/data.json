@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "name": "Nike Air Max (White)",
+    "brand": "Nike",
+    "category": "Running",
+    "price": 140.00,
+    "sizes": [8, 9, 10, 11, 12],
+    "image": "https://www.nike.sa/dw/image/v2/BDVB_PRD/on/demandware.static/-/Sites-akeneo-master-catalog/default/dwd1b6e043/nk/66c/d/f/9/b/c/66cdf9bc_7e9f_4f54_9f52_e1621a9a2f31.jpg",
+    "description": "White Nike Air Max with visible cushioning."
+  },
+  {
+    "id": 2,
+    "name": "Nike Athletic Shoe",
+    "brand": "Nike",
+    "category": "Lifestyle",
+    "price": 130.00,
+    "sizes": [7, 8, 9, 10, 11],
+    "image": "https://static.nike.com/a/images/t_PDP_936_v1/f_auto,q_auto:eco/a13c263c-12b7-499f-9f77-848cd0600cf4/NIKE+INTERACT+RUN.png",
+    "description": "Classic black and white Nike sneaker ideal for casual wear."
+  },
+  {
+    "id": 3,
+    "name": "Nike Air Max (Gray)",
+    "brand": "Nike",
+    "category": "Running",
+    "price": 150.00,
+    "sizes": [8, 9, 10, 11, 12],
+    "image": "https://static.nike.com/a/images/t_PDP_936_v1/f_auto,q_auto:eco/3e5d38a0-6d39-4698-938b-488e80068c8b/NIKE+AIR+MAX+1.png",
+    "description": "Gray Nike Air Max variant, sporty and sleek."
+  },
+  {
+    "id": 4,
+    "name": "Adidas UltraBOOST",
+    "brand": "Adidas",
+    "category": "Running",
+    "price": 180.00,
+    "sizes": [8, 9, 10, 11],
+    "image": "https://img.runningwarehouse.com/watermark/rs.php?path=A1U5XM3-1.jpg&nw=455",
+    "description": "Adidas UltraBOOST featuring Primeknit upper and responsive Boost cushioning."
+  },
+  {
+    "id": 5,
+    "name": "Adidas Gazelle (Retro Suede)",
+    "brand": "Adidas",
+    "category": "Lifestyle",
+    "price": 100.00,
+    "sizes": [7, 8, 9, 10, 11],
+    "image": "https://www.dandyfellow.com/images/gazelle-vintage-shoes-p47019-555552_zoom.jpg",
+    "description": "Classic Adidas Gazelle in retro suede — timeless style." 
+  },
+  {
+    "id": 6,
+    "name": "Adidas Superstar (Shell Toe)",
+    "brand": "Adidas",
+    "category": "Casual",
+    "price": 110.00,
+    "sizes": [8, 9, 10, 11, 12],
+    "image": "https://www.808skate.com/media/catalog/product/cache/3154772c9615514b1458c51736cabcb9/F/W/FWADIDAS354_JqSZvrBx0L9xDX3j.jpg",
+    "description": "Iconic Adidas Superstar with the signature shell toe."
+  },
+  {
+    "id": 7,
+    "name": "Adidas Stan Smith (White/Green)",
+    "brand": "Adidas",
+    "category": "Tennis/Casual",
+    "price": 120.00,
+    "sizes": [8, 9, 10, 11, 12],
+    "image": "https://media.sivasdescalzo.com/media/catalog/product/I/F/IF5658_sivasdescalzo-adidas-Stan_Smith_x_Sporty_Rich-1698327617-1.jpg?width=3840&optimize=high",
+    "description": "Minimalist Adidas Stan Smith, clean leather upper with perforated stripes."
+  },
+  {
+    "id": 8,
+    "name": "Adidas UltraBOOST Uncaged",
+    "brand": "Adidas",
+    "category": "Running",
+    "price": 190.00,
+    "sizes": [8, 9, 10, 11],
+    "image": "https://resources.mandmdirect.com/Images/_default/a/d/3/ad34445_5_cloudzoom.jpg",
+    "description": "Adidas UltraBOOST without cage — sleek and streamlined." 
+  },
+  {
+    "id": 9,
+    "name": "Puma RS-X³ Puzzle",
+    "brand": "Puma",
+    "category": "Lifestyle",
+    "price": 110.00,
+    "sizes": [6, 7, 8, 9, 10],
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/371570/01/sv01/fnd/PNA/fmt/png/RS-X%C2%B3-Puzzle-Men's-Sneakers",
+    "description": "Puma retro chunky silhouette with bold colors."
+  },
+  {
+    "id": 10,
+    "name": "New Balance 574 Core",
+    "brand": "New Balance",
+    "category": "Lifestyle",
+    "price": 85.00,
+    "sizes": [8, 9, 10, 11, 12],
+    "image": "https://twiggz.ca/cdn/shop/files/preview_images/3608e03e995240bab89be2e4bd5461c1.thumbnail.0000000000_800x.jpg?v=1721316854",
+    "description": "New Balance classic with ENCAP midsole for comfort."
+  }
+]
