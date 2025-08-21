@@ -5,7 +5,7 @@ import trainer3 from '../assets/trainer-black.png'
 import person1 from '../assets/roundImg3.png'
 import person2 from '../assets/roundImg2.png'
 import person3 from '../assets/roundImg1.png'
-const Review = () => {
+const Reviews = () => {
     return (
         <section className="review">
             <div className="drops-top">
@@ -78,4 +78,4 @@ const Review = () => {
     )
 }
 
-export default Review;
+export default Reviews;

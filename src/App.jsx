@@ -4,6 +4,7 @@ import NewDrops from './components/NewDrops'
 import Hero from './components/Hero'
 import Categories from './components/Categories'
 import Reviews from './components/Reviews'
+import Footer from './components/Footer'
 
 export default function App() {
     return(
@@ -13,6 +14,7 @@ export default function App() {
         <NewDrops/>
         <Categories/>
         <Reviews/>
+        <Footer/>
         </>
     )
 }
